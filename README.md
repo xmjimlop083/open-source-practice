@@ -1726,6 +1726,7 @@ A GitHub conflict is when people make changes to the same area or line in a file
   - [Micheal Aderinto](https://github.com/ad3rinto)
   - [Michelle Ndiangui](https://github.com/MuthoniMN)
   - [Miguel VR](https://github.com/MiguelVR)
+  - [Miguel Jimenez Lopez](https://github.com/xmjimlop083)
   - [Mikal Laane](https://github.com/goobric)
   - [Mike Hatch](https://github.com/mikeshatch)
   - [Mike Ogbo](https://github.com/mikeyxx)
